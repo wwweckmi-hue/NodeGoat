@@ -1,0 +1,13 @@
+title = "Gitleaks Config"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Bekannte Test-/Legacy-Secrets: fiktiver AWS-Key + rotierte NodeGoat-Alt-Secrets"
+paths = [
+  '''leaked_config\.py''',
+  '''config/env/.*''',
+  '''artifacts/cert/.*''',
+  '''app/cert/.*''',
+]
