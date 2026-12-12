@@ -1,0 +1,8 @@
+# Gitleaks ignore rules
+# Fake-Testkey und bekannte Alt-Secrets aus der NodeGoat-History -
+# anerkannt und nicht aktiv (kein echtes Risiko, daher ignoriert)
+803b87b
+57f638b
+32f597a
+c5f265d
+e0045e6
